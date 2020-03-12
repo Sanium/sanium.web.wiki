@@ -1,8 +1,8 @@
-Tworzenie Issues
+# Tworzenie Issues
 Jeśli chcesz dodać zadanie lub buga, utwórz nowy Issue z nastęnym numerem DBA-*. Następnie utwórz nowy branch dla tego problemu. Po zakończeniu prac zmień Issue na PR.
 
-Pomoc w używaniu Issues i Pull Request
-github/hub oficjalne rozszerzenie do konsoli wspierające wiele funkcji GitHuba.
+# Pomoc w używaniu Issues i Pull Request
+[github/hub](https://github.com/github/hub) oficjalne rozszerzenie do konsoli wspierające wiele funkcji GitHuba.
 
 Po instalacji można używać w konsoli polecenia hub zamiast git
 
